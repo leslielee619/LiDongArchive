@@ -1,5 +1,5 @@
 - 202611    
-  - 20261108 Universal Approximation Theorem | 通用近似定理  
-  - 20261123 Probability Theory and Information Theory | 概率论与信息论
+  - 20261108 [Universal Approximation Theorem](https://cdn.jsdelivr.net/gh/leslielee619/LiDongArchive@main/UniversalApproximationTheorem_20261108.pdf) | [通用近似定理](https://cdn.jsdmirror.com/gh/leslielee619/LiDongArchive@main/UniversalApproximationTheorem_20261108.pdf)
+  - 20261123 [Probability Theory and Information Theory](https://cdn.jsdelivr.net/gh/leslielee619/LiDongArchive@main/ProbabilityTheoryandInformationTheory_20261123.pdf) | [概率论与信息论](https://cdn.jsdmirror.com/gh/leslielee619/LiDongArchive@main/ProbabilityTheoryandInformationTheory_20261123.pdf)
 
 - 202612
